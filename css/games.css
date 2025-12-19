@@ -1,0 +1,10 @@
+
+.ul-games-list li{
+	max-height: none;
+}
+
+.main__trending-items{
+	flex-wrap: wrap;
+	row-gap: 15px;
+}
+

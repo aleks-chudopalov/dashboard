@@ -1,0 +1,7 @@
+.ul-games-list li{
+	max-height: none;
+}
+
+.main__recommended-for-y__items{
+	row-gap: 15px;
+}
